@@ -40,6 +40,9 @@ Project page: https://tabunugoku.github.io/Imel/
 Download the zip file from the Releases page, extract it, and run `Imel.exe`.
 
 ### Building from source
+
+**Version: v1.0.16**
+
 1.  Clone this repository.
 2.  Open `Imel.csproj` in Visual Studio 2026 (with the .NET 10 SDK) or build with the .NET 10 SDK CLI.
 3.  Set the solution configuration to `Release` and build.
@@ -253,6 +256,9 @@ See the LICENSE file for details.
 リリースページからzipファイルをダウンロードして展開し、`Imel.exe` を実行してください。
 
 ### ソースコードからビルドする場合
+
+**バージョン: v1.0.16**
+
 1.  このリポジトリをクローンします。
 2.  Visual Studio 2026（.NET 10 SDK）で `Imel.csproj` を開くか、.NET 10 SDK の CLI でビルドします。
 3.  ソリューション構成を `Release` に設定し、ビルドします。
