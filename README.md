@@ -1,11 +1,13 @@
 # Imel (IME Indicator)
 
+[![Latest release](https://img.shields.io/github/v/release/tabunugoku/Imel)](https://github.com/tabunugoku/Imel/releases/latest)
+[![CI status](https://img.shields.io/github/actions/workflow/status/tabunugoku/Imel/ci.yml?label=CI)](https://github.com/tabunugoku/Imel/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/tabunugoku/Imel)](LICENSE)
+
 **Imel** is a simple IME status indicator for Windows 11.
 The name blends "IME" and "Mieru" (見える, Japanese for "visible"), reflecting the goal of making your input state visible at a glance.
 
 It shows the current input mode (such as `_A` or `あ`) right next to the mouse cursor, so you can check it without looking down at the taskbar.
-
-**Version: v1.0.16**
 
 Project page: https://tabunugoku.github.io/Imel/
 
@@ -38,6 +40,9 @@ Project page: https://tabunugoku.github.io/Imel/
 Download the zip file from the Releases page, extract it, and run `Imel.exe`.
 
 ### Building from source
+
+**Version: v1.0.16**
+
 1.  Clone this repository.
 2.  Open `Imel.csproj` in Visual Studio 2026 (with the .NET 10 SDK) or build with the .NET 10 SDK CLI.
 3.  Set the solution configuration to `Release` and build.
@@ -213,12 +218,14 @@ See the LICENSE file for details.
 
 # Imel (IME Indicator)
 
+[![最新リリース](https://img.shields.io/github/v/release/tabunugoku/Imel)](https://github.com/tabunugoku/Imel/releases/latest)
+[![CI の実行結果](https://img.shields.io/github/actions/workflow/status/tabunugoku/Imel/ci.yml?label=CI)](https://github.com/tabunugoku/Imel/actions/workflows/ci.yml)
+[![ライセンス](https://img.shields.io/github/license/tabunugoku/Imel)](LICENSE)
+
 **Imel (アイメル)** は、Windows 11 向けのシンプルなIME状態表示ツールです。
 名前は「IME」と「見える（Mieru）」を組み合わせた造語で、入力状態が一目でわかるようにという意図が込められています。
 
 マウスカーソルのすぐそばに、現在の入力モード（「_A」や「あ」など）を表示します。視線をタスクバーに移動させることなく、手元で入力状態を確認できます。
-
-**バージョン: v1.0.16**
 
 紹介ページ: https://tabunugoku.github.io/Imel/
 
@@ -249,6 +256,9 @@ See the LICENSE file for details.
 リリースページからzipファイルをダウンロードして展開し、`Imel.exe` を実行してください。
 
 ### ソースコードからビルドする場合
+
+**バージョン: v1.0.16**
+
 1.  このリポジトリをクローンします。
 2.  Visual Studio 2026（.NET 10 SDK）で `Imel.csproj` を開くか、.NET 10 SDK の CLI でビルドします。
 3.  ソリューション構成を `Release` に設定し、ビルドします。
